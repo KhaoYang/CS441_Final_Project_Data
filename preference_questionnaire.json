@@ -453,6 +453,5 @@
     "price_certainty",
     "other"
   ],
-  "optional_blank": "null, never an observed human answer",
   "context_scope": "Lifestyle fields are verification prompts until matching property evidence exists."
 }
