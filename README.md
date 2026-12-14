@@ -1,6 +1,6 @@
 # CampusMatch dataset: 152 generated student scenarios
 
-The apartment rows are real advertised snapshots. Student preferences, choices and profile prose are surveyed examples, not a recruited student survey. No names, NetIDs, fake consent or fake completion dates are included. IDs use SIM_001 through SIM_152.
+The apartment rows are real advertised snapshots. Student preferences, choices and profile prose are surveyed examples. No names, NetIDs, fake consent or fake completion dates are included.
 
 | File | Rows | Purpose |
 | --- | ---: | --- |
