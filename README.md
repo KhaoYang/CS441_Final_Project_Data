@@ -1,4 +1,4 @@
-# CampusMatch dataset: 152 generated student scenarios
+# CampusMatch dataset
 
 The apartment rows are real advertised snapshots. Student preferences, choices and profile prose are surveyed examples. No names, NetIDs, fake consent or fake completion dates are included.
 
