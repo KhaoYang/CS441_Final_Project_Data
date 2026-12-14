@@ -1,0 +1,458 @@
+{
+  "version": "campusmatch-preferences-v2",
+  "fields": [
+    {
+      "key": "has_car",
+      "label": "Will you have a car?",
+      "group": "Practical needs",
+      "kind": "checkbox",
+      "use": "model"
+    },
+    {
+      "key": "has_pet",
+      "label": "Will a pet live with you?",
+      "group": "Practical needs",
+      "kind": "checkbox",
+      "use": "model"
+    },
+    {
+      "key": "absolute_max_cost",
+      "label": "Absolute maximum monthly cost per person, including your reserve ($)",
+      "group": "Practical needs",
+      "kind": "number",
+      "use": "filter",
+      "min": 300,
+      "max": 10000
+    },
+    {
+      "key": "max_walk_minutes",
+      "label": "Maximum approximate walking time (minutes)",
+      "group": "Practical needs",
+      "kind": "number",
+      "use": "filter",
+      "min": 1,
+      "max": 120
+    },
+    {
+      "key": "exact_bedrooms",
+      "label": "Require exactly the selected bedroom count",
+      "group": "Practical needs",
+      "kind": "checkbox",
+      "use": "filter"
+    },
+    {
+      "key": "require_furnished",
+      "label": "Require confirmed furnished housing",
+      "group": "Practical needs",
+      "kind": "checkbox",
+      "use": "filter"
+    },
+    {
+      "key": "require_gym",
+      "label": "Require confirmed gym access",
+      "group": "Practical needs",
+      "kind": "checkbox",
+      "use": "filter"
+    },
+    {
+      "key": "max_roommates",
+      "label": "Maximum preferred roommates (one assumed resident per bedroom)",
+      "group": "Sharing and home life",
+      "kind": "number",
+      "use": "model",
+      "min": 0,
+      "max": 4,
+      "integer": true
+    },
+    {
+      "key": "hard_roommate_limit",
+      "label": "Make the roommate limit a hard requirement",
+      "group": "Sharing and home life",
+      "kind": "checkbox",
+      "use": "filter"
+    },
+    {
+      "key": "max_people_per_bathroom",
+      "label": "Most people you would prefer to share one bathroom",
+      "group": "Sharing and home life",
+      "kind": "number",
+      "use": "model",
+      "min": 1,
+      "max": 5
+    },
+    {
+      "key": "min_bathroom_ratio",
+      "label": "Minimum bathrooms per assumed resident (hard requirement)",
+      "group": "Sharing and home life",
+      "kind": "number",
+      "use": "filter",
+      "min": 0.2,
+      "max": 2
+    },
+    {
+      "key": "preferred_area_per_person",
+      "label": "Preferred minimum whole-unit square feet divided by residents",
+      "group": "Sharing and home life",
+      "kind": "number",
+      "use": "model",
+      "min": 100,
+      "max": 2000
+    },
+    {
+      "key": "hard_area_minimum",
+      "label": "Require that minimum space, confirmed by the source",
+      "group": "Sharing and home life",
+      "kind": "checkbox",
+      "use": "filter"
+    },
+    {
+      "key": "home_days",
+      "label": "Days per week you expect to study or work at home",
+      "group": "Sharing and home life",
+      "kind": "number",
+      "use": "model",
+      "min": 0,
+      "max": 7,
+      "integer": true
+    },
+    {
+      "key": "furnishing_preference",
+      "label": "Furniture preference",
+      "group": "Sharing and home life",
+      "kind": "select",
+      "use": "model",
+      "options": [
+        [
+          "",
+          "No answer"
+        ],
+        [
+          "either",
+          "Either"
+        ],
+        [
+          "furnished",
+          "Prefer furnished"
+        ],
+        [
+          "unfurnished",
+          "Prefer unfurnished / I have furniture"
+        ]
+      ]
+    },
+    {
+      "key": "walk_days",
+      "label": "Days per week you expect to walk to the main selected destination",
+      "group": "Daily travel",
+      "kind": "number",
+      "use": "model",
+      "min": 0,
+      "max": 7,
+      "integer": true
+    },
+    {
+      "key": "secondary_target",
+      "label": "Second regular campus destination",
+      "group": "Daily travel",
+      "kind": "select",
+      "use": "model",
+      "options": [
+        [
+          "",
+          "No second destination"
+        ],
+        [
+          "engineering",
+          "Engineering Quad"
+        ],
+        [
+          "main",
+          "Main Quad"
+        ],
+        [
+          "south",
+          "South campus"
+        ]
+      ]
+    },
+    {
+      "key": "secondary_walk_days",
+      "label": "Days per week you expect to walk to the second destination",
+      "group": "Daily travel",
+      "kind": "number",
+      "use": "model",
+      "min": 0,
+      "max": 7,
+      "integer": true
+    },
+    {
+      "key": "transport_mode",
+      "label": "Usual transport mode",
+      "group": "Daily travel",
+      "kind": "select",
+      "use": "context",
+      "options": [
+        [
+          "",
+          "No answer"
+        ],
+        [
+          "walk",
+          "Walking"
+        ],
+        [
+          "bike",
+          "Bicycle"
+        ],
+        [
+          "bus",
+          "Bus"
+        ],
+        [
+          "car",
+          "Car"
+        ],
+        [
+          "mixed",
+          "Mixed"
+        ]
+      ]
+    },
+    {
+      "key": "priority_parking",
+      "label": "Parking importance (0 = unimportant, 5 = very important)",
+      "group": "Additional tradeoffs",
+      "kind": "number",
+      "use": "model",
+      "min": 0,
+      "max": 5,
+      "integer": true
+    },
+    {
+      "key": "priority_pets",
+      "label": "Pet compatibility importance (0\u20135)",
+      "group": "Additional tradeoffs",
+      "kind": "number",
+      "use": "model",
+      "min": 0,
+      "max": 5,
+      "integer": true
+    },
+    {
+      "key": "priority_price_certainty",
+      "label": "Predictable prices and clearly quoted fees importance (0\u20135)",
+      "group": "Additional tradeoffs",
+      "kind": "number",
+      "use": "model",
+      "min": 0,
+      "max": 5,
+      "integer": true
+    },
+    {
+      "key": "quiet_importance",
+      "label": "Quiet surroundings importance (0\u20135)",
+      "group": "Lifestyle and verification",
+      "kind": "number",
+      "use": "context",
+      "min": 0,
+      "max": 5,
+      "integer": true
+    },
+    {
+      "key": "sleep_schedule",
+      "label": "Usual sleep schedule",
+      "group": "Lifestyle and verification",
+      "kind": "select",
+      "use": "context",
+      "options": [
+        [
+          "",
+          "No answer"
+        ],
+        [
+          "early",
+          "Early sleeper / early riser"
+        ],
+        [
+          "late",
+          "Late sleeper"
+        ],
+        [
+          "variable",
+          "Varies"
+        ]
+      ]
+    },
+    {
+      "key": "guest_frequency",
+      "label": "Comfortable frequency of roommate guests",
+      "group": "Lifestyle and verification",
+      "kind": "select",
+      "use": "context",
+      "options": [
+        [
+          "",
+          "No answer"
+        ],
+        [
+          "rare",
+          "Rarely"
+        ],
+        [
+          "weekly",
+          "A few times a week"
+        ],
+        [
+          "frequent",
+          "Frequently"
+        ],
+        [
+          "flexible",
+          "Flexible"
+        ]
+      ]
+    },
+    {
+      "key": "cleanliness",
+      "label": "Preferred shared-space cleanliness",
+      "group": "Lifestyle and verification",
+      "kind": "select",
+      "use": "context",
+      "options": [
+        [
+          "",
+          "No answer"
+        ],
+        [
+          "relaxed",
+          "Relaxed"
+        ],
+        [
+          "moderate",
+          "Moderately tidy"
+        ],
+        [
+          "strict",
+          "Very tidy"
+        ]
+      ]
+    },
+    {
+      "key": "smoking_environment",
+      "label": "Preferred smoking environment",
+      "group": "Lifestyle and verification",
+      "kind": "select",
+      "use": "context",
+      "options": [
+        [
+          "",
+          "No answer"
+        ],
+        [
+          "smoke_free",
+          "Smoke-free home"
+        ],
+        [
+          "flexible",
+          "Flexible"
+        ]
+      ]
+    },
+    {
+      "key": "natural_light_importance",
+      "label": "Natural light importance (0\u20135)",
+      "group": "Lifestyle and verification",
+      "kind": "number",
+      "use": "context",
+      "min": 0,
+      "max": 5,
+      "integer": true
+    },
+    {
+      "key": "internet_importance",
+      "label": "Reliable internet importance (0\u20135)",
+      "group": "Lifestyle and verification",
+      "kind": "number",
+      "use": "context",
+      "min": 0,
+      "max": 5,
+      "integer": true
+    },
+    {
+      "key": "maintenance_importance",
+      "label": "Responsive maintenance importance (0\u20135)",
+      "group": "Lifestyle and verification",
+      "kind": "number",
+      "use": "context",
+      "min": 0,
+      "max": 5,
+      "integer": true
+    },
+    {
+      "key": "accessibility",
+      "label": "Access needs to verify",
+      "group": "Lifestyle and verification",
+      "kind": "select",
+      "use": "context",
+      "options": [
+        [
+          "",
+          "No answer"
+        ],
+        [
+          "none",
+          "No particular requirement"
+        ],
+        [
+          "avoid_stairs",
+          "Avoid stairs"
+        ],
+        [
+          "step_free",
+          "Step-free access / elevator needed"
+        ]
+      ]
+    },
+    {
+      "key": "preferred_lease_months",
+      "label": "Preferred lease length in months (verify availability)",
+      "group": "Lifestyle and verification",
+      "kind": "number",
+      "use": "context",
+      "min": 1,
+      "max": 24,
+      "integer": true
+    },
+    {
+      "key": "move_in_month",
+      "label": "Preferred move-in month",
+      "group": "Lifestyle and verification",
+      "kind": "month",
+      "use": "context"
+    },
+    {
+      "key": "other_preferences",
+      "label": "Anything else that matters? (optional; avoid identifying details)",
+      "group": "Lifestyle and verification",
+      "kind": "text",
+      "use": "context",
+      "max_length": 500
+    }
+  ],
+  "reason_tags": [
+    "cost",
+    "walk",
+    "bathroom",
+    "roommates",
+    "space",
+    "furniture",
+    "laundry",
+    "parking",
+    "pet_policy",
+    "company",
+    "price_certainty",
+    "other"
+  ],
+  "optional_blank": "null, never an observed human answer",
+  "context_scope": "Lifestyle fields are verification prompts until matching property evidence exists."
+}
